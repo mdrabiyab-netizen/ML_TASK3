@@ -88,7 +88,7 @@ Runtime → Change runtime type → T4 GPU → Save
 ---
 
 ## 👤 Author
-**Umesh**  
+**RABIYA**  
 Machine Learning Intern — Prodigy InfoTech  
 🔗 [GitHub](https://github.com/Umesh3516)
 
